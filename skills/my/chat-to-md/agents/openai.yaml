@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat to Markdown"
+  short_description: "Convert ChatGPT share chats into markdown files"
+  default_prompt: "Convert the provided ChatGPT share URL to Markdown using ./.codex/skills/chat-to-md/scripts/chat_to_md.sh and save it under docs/."

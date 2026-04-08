@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+/skills/*
+!/skills/my/
+!/skills/my/**
+
+my-config.toml
